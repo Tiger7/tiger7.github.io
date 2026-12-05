@@ -1,0 +1,841 @@
+---
+title: "LG디스플레이"
+description: "LG디스플레이 셀 리포트"
+date: 2026-12-5
+---
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LG디스플레이(034220) 구조적 한계와 매도 논리</title>
+<meta name="description" content="제42기 3분기 보고서 정밀 분석을 바탕으로 LG디스플레이의 외형 축소, 재무 레버리지, 유동성 압박을 진단한 투자 리서치 노트입니다.">
+<style>
+:root{--bg:#edf1f4;--ink:#142235;--muted:#475569;--accent:#0b6b69;--soft:#e6f3f1;--line:#d9e1e8;--dark:#102333}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}button,input{font:inherit}a{color:var(--accent);text-underline-offset:3px}button{cursor:pointer;color:inherit;min-height:44px;padding:8px 15px;border:1px solid #8395a5;border-radius:10px;background:white;font-size:14px}button:hover{background:var(--soft)}button:disabled{opacity:.4;cursor:default}:focus-visible{outline:3px solid #2855a6;outline-offset:4px}.primary{background:var(--accent);border-color:var(--accent);color:white}.primary:hover{background:#085c5a}.top{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;gap:15px;background:#f7f9fa;border-bottom:1px solid var(--line)}.brand{font-size:13px;letter-spacing:.12em;font-weight:750}.brand span{color:var(--accent)}.tools{display:flex;gap:8px}.viewport{height:calc(100dvh - 118px);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}.stage{position:absolute;width:1200px;height:720px;transform-origin:center center;flex:none}.slide{display:none;position:absolute;inset:0;width:1200px;height:720px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:36px 48px 22px;grid-template-rows:auto auto minmax(0,1fr) auto;gap:22px;overflow:hidden;box-shadow:0 12px 40px #1634480b}.slide.active{display:grid}.eyebrow{display:flex;justify-content:space-between;gap:16px;color:var(--accent);font-size:14px;font-weight:700;letter-spacing:.08em;line-height:1.3}.titles h1,.titles h2{font-size:49px;line-height:1.2;letter-spacing:-.035em;margin:0 0 17px;white-space:pre-line;word-break:keep-all}.titles h1{font-size:62px}.lead{font-size:23px;color:var(--muted);line-height:1.5;margin:0}.body{display:flex;flex-direction:column;justify-content:center;gap:32px;min-height:0}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px}.metric{border-top:2px solid var(--accent);padding-top:20px;min-width:0}.metric strong{display:block;color:var(--accent);font-size:40px;letter-spacing:-.04em;line-height:1.15;font-variant-numeric:tabular-nums;margin-bottom:12px}.metric span{display:block;font-size:17px;color:var(--muted);line-height:1.45}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:19px;min-width:0}.card{background:#f5f7f9;border:1px solid var(--line);border-radius:15px;padding:26px;min-width:0}.card h3{font-size:25px;margin:0 0 15px;line-height:1.25;letter-spacing:-.025em}.card p{font-size:23px;line-height:1.6;margin:0;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}.source-row{border-top:1px solid var(--line);padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:13px;color:var(--muted)}.source-row button{border:none;background:transparent;color:var(--accent);font-size:16px;padding:5px 0;min-height:40px}.source-row button::after{content:' ▾'}.source-row button[aria-expanded=true]::after{content:' ▴'}.hero{background:var(--dark);color:white}.hero .lead,.hero .card p,.hero .source-row{color:#c9d8e1}.hero .eyebrow,.hero .source-row button,.hero .metric strong{color:#98ded5}.hero .metric span{color:#c9d8e1}.hero .card{background:#183448;border-color:#3d586b}.hero .card h3{color:#98ded5}.drawer{position:absolute;left:32px;right:32px;bottom:65px;max-height:555px;background:#fff;color:var(--ink);border:1px solid #8aa5b4;border-radius:16px;box-shadow:0 -12px 40px #10233333;z-index:10;display:flex;flex-direction:column}.drawer[hidden]{display:none}.drawer-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 22px;border-bottom:1px solid var(--line);flex:none;background:#eaf4f2;border-radius:16px 16px 0 0}.drawer-head h3{font-size:20px;margin:0}.drawer-head button{font-size:16px}.source-content{padding:24px 30px;overflow:auto;overscroll-behavior:contain;line-height:1.85;font-size:22px;min-height:0;overflow-wrap:anywhere}.source-content p{margin:0 0 22px}.original{margin-top:30px;border-top:1px solid var(--line);padding-top:12px;font-size:17px;line-height:1.8;color:var(--muted)}summary{cursor:pointer;min-height:44px;padding:8px 0}.original h3{font-size:21px}.original a{word-break:break-all}.original table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:15px}.original th,.original td{border:1px solid var(--line);padding:10px;overflow-wrap:anywhere}.original th{background:#eef3f6}.original blockquote{border-left:3px solid var(--accent);padding-left:15px}.range{font-size:14px;color:var(--muted);margin:12px 0}.bottom{height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:7px 24px;background:#f7f9fa;border-top:1px solid var(--line)}.nav{display:flex;align-items:center;gap:14px}.counter{font-size:14px;font-variant-numeric:tabular-nums;min-width:60px;text-align:center}.hint{color:var(--muted);font-size:12px}.timer{display:flex;align-items:center;gap:8px;font-size:13px}.timer output{font-variant-numeric:tabular-nums}.timer button{font-size:12px;padding:6px 10px}.progress{position:absolute;bottom:0;left:0;height:3px;background:var(--accent);width:3.33%;transition:width .15s}.compact .stage,.compact .slide{width:480px;height:860px}.compact .slide{padding:26px 24px 15px;gap:22px;border-radius:16px}.compact .eyebrow{font-size:12px;letter-spacing:.04em}.compact .titles h1{font-size:46px}.compact .titles h2{font-size:38px}.compact .lead{font-size:21px}.compact .body{gap:24px}.compact .metrics{gap:12px}.compact .metric{padding-top:14px}.compact .metric strong{font-size:28px}.compact .metric span{font-size:15px}.compact .cards{grid-template-columns:1fr;gap:14px}.compact .card{padding:19px 21px}.compact .card h3{font-size:23px;margin-bottom:9px}.compact .card p{font-size:21px;line-height:1.55}.compact .source-row{gap:8px;font-size:11px}.compact .source-row button{font-size:17px}.compact .drawer{left:12px;right:12px;bottom:60px;max-height:670px}.compact .drawer-head{padding:12px 16px}.compact .drawer-head h3{font-size:18px}.compact .source-content{font-size:22px;padding:20px}.compact .original table,.compact .original tbody,.compact .original tr,.compact .original td{display:block;width:100%}.compact .original thead{display:none}.compact .original tr{margin:15px 0;border:1px solid var(--line)}.compact .original td::before{content:attr(data-label);display:block;font-size:14px;font-weight:700;color:var(--muted)}dialog{width:min(720px,calc(100% - 24px));max-height:85dvh;overflow:auto;border:1px solid var(--line);border-radius:18px;padding:24px;color:var(--ink)}dialog::backdrop{background:#10233399}.dhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.dhead h2{font-size:23px;margin:0}.toc{display:grid;gap:7px}.toc button{text-align:left;line-height:1.5;font-size:15px}.toc button span{display:inline-block;color:var(--accent);margin-right:10px;font-variant-numeric:tabular-nums}.about p,.about li{line-height:1.7;font-size:15px}.about h3{font-size:18px}.toast{position:fixed;left:50%;bottom:72px;transform:translateX(-50%);background:var(--dark);color:white;border-radius:10px;padding:12px 18px;max-width:90%;font-size:14px;z-index:100}.toast:empty{display:none}.print-source{display:none}.skip{position:absolute;left:10px;top:-80px;z-index:90}.skip:focus{top:8px;background:white;padding:10px}#raw,#edited{display:none}
+@media(max-width:700px){.top{height:58px;padding:0 10px;gap:5px}.brand{font-size:10px;letter-spacing:.05em}.tools{gap:5px}.tools button{font-size:12px;padding:6px 8px}.bottom{height:66px;padding:7px 10px;gap:5px}.viewport{height:calc(100dvh - 124px)}.hint{display:none}.nav{gap:6px}.nav button{font-size:13px;padding:6px 10px}.counter{font-size:12px;min-width:45px}.timer{gap:4px;font-size:12px}.timer button{font-size:11px;padding:5px 7px}.timer .reset{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@page{size:A4 landscape;margin:12mm}
+@media print{html,body{height:auto;overflow:visible;background:white;font-size:11pt}.top,.bottom,.source-row,.drawer,.toast,dialog,.skip{display:none!important}.viewport{height:auto;overflow:visible;display:block;position:static}.stage,.compact .stage{position:static;width:auto;height:auto;transform:none!important}.slide,.slide.active,.compact .slide{display:block;position:relative;inset:auto;width:auto;height:auto;min-height:175mm;padding:10mm 8mm;border:0;border-radius:0;box-shadow:none;background:white!important;color:#111!important;overflow:visible;break-before:page;break-inside:avoid}.slide:first-child{break-before:auto}.eyebrow{font-size:10pt;margin-bottom:7mm;color:#333!important}.titles h1,.compact .titles h1{font-size:30pt}.titles h2,.compact .titles h2{font-size:27pt}.lead,.hero .lead{font-size:14pt;color:#333!important;margin-bottom:8mm}.body{display:flex;gap:7mm;min-height:0}.cards,.compact .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(55mm,1fr));gap:4mm}.card,.hero .card,.compact .card{padding:5mm;background:white;border:1px solid #aaa}.card h3,.compact .card h3{font-size:15pt;color:#111!important}.card p,.compact .card p{font-size:13pt;color:#333!important}.metrics{margin-bottom:3mm}.metric strong,.compact .metric strong{font-size:25pt;color:#111!important}.metric span,.hero .metric span{font-size:11pt;color:#333!important}.print-source{display:block;break-before:page;line-height:1.85;font-size:11pt}.print-source h2{font-size:20pt;break-after:avoid}.print-source>article{break-before:page}.print-source p{orphans:3;widows:3}body.print-manuscript .viewport{display:none!important}body.print-slides .print-source{display:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#slide-01">발표 본문으로</a>
+<header class="top">
+  <div class="brand">FIELDNOTES <span>/ DISPLAY</span></div>
+  <div class="tools">
+    <button id="menu">목차</button>
+    <button id="fullscreen">전체화면</button>
+    <button id="print">PDF · 인쇄</button>
+    <button id="info" aria-label="자료 안내">안내</button>
+  </div>
+</header>
+<main class="viewport" id="viewport" aria-label="발표 슬라이드">
+  <div class="stage" id="stage">
+
+    <!-- SLIDE 01 -->
+    <section class="slide hero active" id="slide-01" data-start="0" data-end="60" aria-labelledby="title-01">
+      <div class="eyebrow"><span>EQUITY RESEARCH · SELL THESIS</span><span>01 / 11 · 1 MIN</span></div>
+      <div class="titles">
+        <h1 id="title-01" tabindex="-1">영업흑자 전환에도 불구하고
+왜 매도 포지션을 권고하는가</h1>
+        <p class="lead">제42기 3분기 보고서 분석을 통해 외형 축소와 재무 압박을 진단했습니다.</p>
+      </div>
+      <div class="body">
+        <div class="metrics">
+          <div class="metric"><strong>+2,389억 원</strong><span>3Q 누적 연결 당기순이익</span></div>
+          <div class="metric"><strong>254%</strong><span>부채비율 재상승 수치</span></div>
+        </div>
+        <div class="cards">
+          <article class="card"><h3>펀더멘털 후퇴</h3><p>누적 매출 6.4% 감소 및 대형 TV·IT 패널 점유율 11.9%로 하락했습니다.</p></article>
+          <article class="card"><h3>유동성 병목</h3><p>이자비용이 영업이익을 초과하며 1년 내 만기 금융부채가 집중됐습니다.</p></article>
+        </div>
+      </div>
+      <div class="source-row">
+        <button class="source-toggle" aria-controls="source-01" aria-expanded="false">이 대목의 원고 펼치기</button>
+        <span>DISPLAY / INVESTMENT NOTES</span>
+      </div>
+      <div class="drawer" id="source-01" hidden>
+        <div class="drawer-head">
+          <h3>01 · 영업흑자 전환에도 불구하고 왜 매도 포지션을 권고하는가</h3>
+          <button class="source-close" aria-label="원고 닫기">닫기 ×</button>
+        </div>
+        <div class="source-content" tabindex="0" aria-label="이 슬라이드의 발표 원고">
+          <p>오늘 살펴볼 기업은 LG디스플레이입니다. 2026년 11월 16일 공시된 제42기 3분기 보고서를 보면 3분기 단독 실적은 표면적으로 양호해 보입니다. 하지만 숫자 이면을 뜯어보면 구조적 한계가 뚜렷합니다.</p>
+          <p>누적 매출은 전년 동기 대비 6.4% 줄었고, 영업이익 2,896억 원을 내고도 막대한 금융비용과 영업외손실 탓에 누적 당기순이익 2,389억 원을 기록해 전년 동기 대비 63.5% 감소했습니다. 부채비율 역시 254%까지 다시 치솟았습니다.</p>
+          <p>단순한 분기 실적 반등에 속지 않고 재무 건전성과 사업 구조를 냉정하게 따져봐야 할 시점입니다. 먼저 매도 논리를 뒷받침하는 네 가지 핵심 근거부터 정리해 보겠습니다.</p>
+          <details class="original">
+            <summary>상세 내용 보기</summary>
+            <p class="range">01번 슬라이드에 해당하는 상세 내용을 원래 순서대로 다듬었습니다.</p>
+            <h3>분석 기준 및 핵심 개요</h3>
+            <p>본 리서치 노트는 엘지디스플레이(주) 제42기 3분기 보고서(2026.11.16 공시)의 연결 및 별도 재무제표, 사업 현황 데이터를 기반으로 작성되었습니다. 외형 축소, 재무 레버리지, 유동성 압박의 세 축에서 구조적 매도 논리를 제시합니다.</p>
+            <p><a href="https://dart.fss.or.kr" target="_blank" rel="noopener noreferrer">https://dart.fss.or.kr</a></p>
+            <details class="foreign-citation">
+              <summary>인용 자료 원문 보기</summary>
+              <p>LG디스플레이(034220) 구조적 한계와 매도 논리 — 제42기 3분기 보고서 정밀 분석 기반 외형 축소·재무 레버리지·유동성 압박의 구조적 진단 (2026.11.16 공시)</p>
+            </details>
+            <p>단기 환율 효과에 따른 장부상 이익보다 누적 손익과 차입금 만기 구조에 초점을 맞춘 분석입니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 02 -->
+    <section class="slide" id="slide-02" data-start="60" data-end="120" aria-labelledby="title-02">
+      <div class="eyebrow"><span>INVESTMENT THESIS · OVERVIEW</span><span>02 / 11 · 1 MIN</span></div>
+      <div class="titles">
+        <h2 id="title-02" tabindex="-1">매도 포지션을 구축해야 하는
+네 가지 핵심 근거</h2>
+        <p class="lead">외형 위축부터 유동성 압박까지 복합적인 하방 요인이 얽혀 있습니다.</p>
+      </div>
+      <div class="body">
+        <div class="cards">
+          <article class="card"><h3>외형과 점유율 후퇴</h3><p>3Q 누적 매출이 6.4% 줄고 대형 TV·IT 패널 점유율은 11.9%로 하락했습니다.</p></article>
+          <article class="card"><h3>순이익 감소와 영업외손익</h3><p>누적 순이익은 2,389억 원으로 흑자지만 전년 동기 대비 63.5% 감소했습니다.</p></article>
+          <article class="card"><h3>과도한 단기상환 부담</h3><p>부채비율 254% 상승과 함께 1년 내 만기 금융부채가 급증했습니다.</p></article>
+          <article class="card"><h3>재고 누적과 투자 부담</h3><p>재고자산 3.19조 원 급증 속에 연간 2조 원대 CAPEX를 강행합니다.</p></article>
+        </div>
+      </div>
+      <div class="source-row">
+        <button class="source-toggle" aria-controls="source-02" aria-expanded="false">이 대목의 원고 펼치기</button>
+        <span>DISPLAY / INVESTMENT NOTES</span>
+      </div>
+      <div class="drawer" id="source-02" hidden>
+        <div class="drawer-head">
+          <h3>02 · 매도 포지션을 구축해야 하는 네 가지 핵심 근거</h3>
+          <button class="source-close" aria-label="원고 닫기">닫기 ×</button>
+        </div>
+        <div class="source-content" tabindex="0" aria-label="이 슬라이드의 발표 원고">
+          <p>LG디스플레이에 대해 매도 포지션을 권고하는 이유는 크게 네 가지입니다. 첫째는 본업의 외형과 시장 점유율이 동시에 후퇴하고 있다는 점입니다. 매출이 줄어들면서 고정비 흡수력이 떨어지고 있습니다.</p>
+          <p>둘째는 이익의 착시 현상입니다. 영업이익을 냈지만 이자비용과 영업외손실이 그보다 훨씬 커서 누적 당기순이익은 전년보다 줄었습니다.</p>
+          <p>셋째와 넷째는 재무와 현금흐름의 문제입니다. 1년 안에 갚아야 할 금융부채가 10조 원을 넘어선 가운데 재고는 쌓이고 설비투자는 오히려 늘어나고 있습니다. 그렇다면 먼저 사업 포트폴리오와 고객 구조에는 어떤 취약점이 있는지 살펴볼까요?</p>
+          <details class="original">
+            <summary>상세 내용 보기</summary>
+            <p class="range">02번 슬라이드에 해당하는 상세 내용을 원래 순서대로 다듬었습니다.</p>
+            <h3>핵심 투자 의견 요약</h3>
+            <p>1) 외형 및 점유율 후퇴: 3Q 누적 매출 -6.4%, 대형 TV·IT 패널 점유율 11.9%. 2) 이익의 착시: 누적 순이익 63.5% 감소, 흑자 유지. 3) 과도한 부채: 부채비율 254%, 단기 도래 부채 급증. 4) 재고 및 투자 부담: 재고 3.19조 원, 연간 2조 원대 CAPEX 집행.</p>
+            <p><a href="https://dart.fss.or.kr" target="_blank" rel="noopener noreferrer">https://dart.fss.or.kr</a></p>
+            <details class="foreign-citation">
+              <summary>인용 자료 원문 보기</summary>
+              <p>매도 포지션을 구축해야 하는 4가지 핵심 근거: 외형 및 점유율 후퇴, 순이익 감소와 영업외손익, 과도한 부채 및 단기상환, 재고 누적과 투자 부담</p>
+            </details>
+            <p>네 가지 요인은 개별 리스크가 아니라 상호 연쇄적으로 현금흐름을 압박하는 구조입니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 03 -->
+    <section class="slide" id="slide-03" data-start="120" data-end="180" aria-labelledby="title-03">
+      <div class="eyebrow"><span>PART 01 · BUSINESS PORTFOLIO</span><span>03 / 11 · 1 MIN</span></div>
+      <div class="titles">
+        <h2 id="title-03" tabindex="-1">소수 글로벌 고객사에 편중된
+취약한 매출 구조</h2>
+        <p class="lead">상위 10개 고객사 비중이 92%에 달해 단가 협상력이 열위에 놓여 있습니다.</p>
+      </div>
+      <div class="body">
+        <div class="metrics">
+          <div class="metric"><strong>17.42조 원</strong><span>3Q 누적 총 매출액</span></div>
+          <div class="metric"><strong>56.1%</strong><span>단일 '가'사 매출 비중</span></div>
+          <div class="metric"><strong>62%</strong><span>전체 매출 내 OLED 비중</span></div>
+        </div>
+        <div class="cards">
+          <article class="card"><h3>제품군별 매출 구성</h3><p>Mobile 38.2%, IT 33.3%, TV 18.6%, Auto 9.9% 순으로 분포합니다.</p></article>
+          <article class="card"><h3>극심한 고객 편중</h3><p>해외 매출이 95%이며 '가'사 단일 매출만 9.77조 원을 차지합니다.</p></article>
+          <article class="card"><h3>협상력 열위와 고정비</h3><p>소수 세트업체의 단가 인하 압력과 OLED 전환 고정비가 상존합니다.</p></article>
+        </div>
+      </div>
+      <div class="source-row">
+        <button class="source-toggle" aria-controls="source-03" aria-expanded="false">이 대목의 원고 펼치기</button>
+        <span>DISPLAY / INVESTMENT NOTES</span>
+      </div>
+      <div class="drawer" id="source-03" hidden>
+        <div class="drawer-head">
+          <h3>03 · 소수 글로벌 고객사에 편중된 취약한 매출 구조</h3>
+          <button class="source-close" aria-label="원고 닫기">닫기 ×</button>
+        </div>
+        <div class="source-content" tabindex="0" aria-label="이 슬라이드의 발표 원고">
+          <p>2026년 3분기 누적 매출 17.42조 원의 구성을 보면 스마트폰과 워치 등 모바일이 38.2%, IT 기기가 33.3%로 중소형 비중이 70%를 넘습니다. TV는 18.6%, 차량용 디스플레이는 9.9% 수준입니다.</p>
+          <p>더 눈여겨볼 대목은 고객 집중도입니다. 전체 매출의 95%가 해외에서 발생하고, 상위 10개 고객사가 매출의 92%를 차지합니다. 특히 '가'사 한 곳에서 나오는 매출만 9.77조 원으로 전체의 56.1%에 육박합니다.</p>
+          <p>이렇게 특정 고객사에 의존도가 높으면 패널 공급사는 단가 인하 압력을 방어하기 어렵습니다. OLED 비중을 62%까지 끌어올렸지만 막대한 감가상각 등 고정비 부담이 여전한데, 글로벌 시장 내 점유율 추이는 어떨까요?</p>
+          <details class="original">
+            <summary>상세 내용 보기</summary>
+            <p class="range">03번 슬라이드에 해당하는 상세 내용을 원래 순서대로 다듬었습니다.</p>
+            <h3>2026년 3분기 누적 제품군별 매출 및 고객 집중도</h3>
+            <p>총 매출 17.42조 원 중 Mobile 등 6.65조 원(38.2%), IT 5.80조 원(33.3%), TV 3.24조 원(18.6%), Auto 1.73조 원(9.9%)을 기록했습니다. 상위 10개사 매출 비중은 92%, 단일 '가'사 매출은 9.77조 원(56.1%)입니다.</p>
+            <p><a href="https://dart.fss.or.kr" target="_blank" rel="noopener noreferrer">https://dart.fss.or.kr</a></p>
+            <details class="foreign-citation">
+              <summary>인용 자료 원문 보기</summary>
+              <p>매출의 95%가 해외, 상위 10개 고객사 비중 92% / 단일 고객 의존도: '가'사 단일 매출만 9.77조원(56.1%) 차지 / OLED 비중 62%</p>
+            </details>
+            <p>소수 글로벌 세트업체 중심의 매출 구조는 전방 수요 둔화 시 판가와 물량 양면에서 실적 변동성을 키웁니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 04 -->
+    <section class="slide" id="slide-04" data-start="180" data-end="240" aria-labelledby="title-04">
+      <div class="eyebrow"><span>PART 01 · MARKET POSITION</span><span>04 / 11 · 1 MIN</span></div>
+      <div class="titles">
+        <h2 id="title-04" tabindex="-1">대형 TV·IT 패널 시장 점유율의
+3개년 연속 하락세</h2>
+        <p class="lead">중국 패널업체의 공세 속에 TV와 IT 전 영역에서 지위가 약화되고 있습니다.</p>
+      </div>
+      <div class="body">
+        <div class="metrics">
+          <div class="metric"><strong>15.7 → 11.9%</strong><span>대형 TV·IT 패널 점유율 추이</span></div>
+          <div class="metric"><strong>14.1 → 8.9%</strong><span>TV 패널 점유율 급감</span></div>
+          <div class="metric"><strong>19.1 → 16.2%</strong><span>IT 패널 점유율 하락</span></div>
+        </div>
+        <div class="cards">
+          <article class="card"><h3>TV 시장 한 자릿수 추락</h3><p>2024년 14.1%에서 2026년 3분기 8.9%까지 점유율이 밀려났습니다.</p></article>
+          <article class="card"><h3>IT 패널 경쟁 심화</h3><p>2024년 19.1%였던 IT 패널 점유율도 16.2%로 매년 축소 중입니다.</p></article>
+          <article class="card"><h3>중국 업체의 OLED 침투</h3><p>BOE·CSOT가 LCD 과점화에 이어 중형 OLED 시장까지 추격하고 있습니다.</p></article>
+        </div>
+      </div>
+      <div class="source-row">
+        <button class="source-toggle" aria-controls="source-04" aria-expanded="false">이 대목의 원고 펼치기</button>
+        <span>DISPLAY / INVESTMENT NOTES</span>
+      </div>
+      <div class="drawer" id="source-04" hidden>
+        <div class="drawer-head">
+          <h3>04 · 대형 TV·IT 패널 시장 점유율의 3개년 연속 하락세</h3>
+          <button class="source-close" aria-label="원고 닫기">닫기 ×</button>
+        </div>
+        <div class="source-content" tabindex="0" aria-label="이 슬라이드의 발표 원고">
+          <p>산업 내 시장 지위를 보면 하락세가 더욱 선명합니다. 대형 TV·IT 패널 전체 시장 점유율은 2024년 15.7%에서 2025년 13.4%로 떨어졌고, 2026년 3분기에는 11.9%까지 내려앉았습니다.</p>
+          <p>세부 품목별로 보면 TV 패널 점유율이 2024년 14.1%에서 올해 3분기 8.9%로 한 자릿수까지 급감했습니다. 기존 강점이 있던 IT 패널 역시 19.1%에서 16.2%로 매년 뒷걸음질 치고 있습니다.</p>
+          <p>이는 중국 BOE와 CSOT가 LCD 시장을 장악한 데 이어 이제는 고부가 영역인 중형 OLED 시장까지 빠르게 침투하고 있기 때문입니다. 이런 점유율 하락은 실제 손익계산서에 어떤 숫자로 찍혔을까요?</p>
+          <details class="original">
+            <summary>상세 내용 보기</summary>
+            <p class="range">04번 슬라이드에 해당하는 상세 내용을 원래 순서대로 다듬었습니다.</p>
+            <h3>중대형·TV·IT 패널 시장 점유율 추이 (제40기~제42기 3Q)</h3>
+            <p>대형 TV·IT 패널 시장 점유율은 제40기(2024년) 15.7%, 제41기(2025년) 13.4%, 제42기 3Q 11.9%로 3개년 연속 하락했습니다. 같은 기간 TV 패널은 14.1% → 10.4% → 8.9%, IT 패널은 19.1% → 17.6% → 16.2%를 기록했습니다.</p>
+            <p><a href="https://dart.fss.or.kr" target="_blank" rel="noopener noreferrer">https://dart.fss.or.kr</a></p>
+            <details class="foreign-citation">
+              <summary>인용 자료 원문 보기</summary>
+              <p>중국 BOE·CSOT 추격: LCD 과점화 이후 중형 OLED 시장까지 침투 / 제40기 15.7% → 제41기 13.4% → 제42기 3Q 11.9%</p>
+            </details>
+            <p>한국 패널업체의 기술 우위 영역이었던 중형 OLED까지 중국 경쟁사들의 추격이 본격화되고 있습니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 05 -->
+    <section class="slide" id="slide-05" data-start="240" data-end="300" aria-labelledby="title-05">
+      <div class="eyebrow"><span>PART 02 · EARNINGS SUMMARY</span><span>05 / 11 · 1 MIN</span></div>
+      <div class="titles">
+        <h2 id="title-05" tabindex="-1">누적 흑자 유지에도
+줄어든 영업이익과 순이익</h2>
+        <p class="lead">누적 순이익은 2,389억 원으로 전년 동기 대비 63.5% 감소했습니다.</p>
+      </div>
+      <div class="body">
+        <div class="metrics">
+          <div class="metric"><strong>-6.4%</strong><span>3Q 누적 매출액 증감률</span></div>
+          <div class="metric"><strong>2,896억 원</strong><span>3Q 누적 연결 영업이익</span></div>
+          <div class="metric"><strong>+2,389억 원</strong><span>3Q 누적 당기순이익</span></div>
+        </div>
+        <div class="cards">
+          <article class="card"><h3>매출과 영업이익 동반 감소</h3><p>누적 매출 17.42조 원(-6.4%), 영업이익 2,896억 원(-16.9%)으로 축소됐습니다.</p></article>
+          <article class="card"><h3>영업외손익 대규모 적자전환</h3><p>기타영업외손익이 전년 +9,380억 원에서 -1,353억 원으로 급락했습니다.</p></article>
+          <article class="card"><h3>금융손익 적자 지속</h3><p>누적 금융손익 순액이 -4,017억 원을 기록하며 영업이익을 잠식했습니다.</p></article>
+        </div>
+      </div>
+      <div class="source-row">
+        <button class="source-toggle" aria-controls="source-05" aria-expanded="false">이 대목의 원고 펼치기</button>
+        <span>DISPLAY / INVESTMENT NOTES</span>
+      </div>
+      <div class="drawer" id="source-05" hidden>
+        <div class="drawer-head">
+          <h3>05 · 누적 흑자 유지에도 줄어든 영업이익과 순이익</h3>
+          <button class="source-close" aria-label="원고 닫기">닫기 ×</button>
+        </div>
+        <div class="source-content" tabindex="0" aria-label="이 슬라이드의 발표 원고">
+          <p>연결 포괄손익계산서를 보면 42기 3분기 누적 매출액은 17조 4,231억 원으로 전년 동기 18조 6,092억 원 대비 1조 1,861억 원 줄었습니다. 영업이익 역시 2,896억 원으로 전년보다 16.9% 감소했습니다.</p>
+          <p>진짜 문제는 영업이익 아래쪽에 있습니다. 금융손익 순액이 마이너스 4,017억 원에 달했고, 기타영업외손익도 전년 플러스 9,380억 원에서 마이너스 1,353억 원으로 1조 원 넘게 악화됐습니다.</p>
+          <p>그 결과 누적 순이익은 전년 6,550억 원 흑자에서 올해 2,389억 원 흑자로 줄었습니다. 그런데 언론에 보도된 3분기 단독 순이익 7,556억 원 흑자는 어떻게 나온 숫자일까요?</p>
+          <details class="original">
+            <summary>상세 내용 보기</summary>
+            <p class="range">05번 슬라이드에 해당하는 상세 내용을 원래 순서대로 다듬었습니다.</p>
+            <h3>연결 포괄손익계산서 핵심 요약 (제41기 vs 제42기 3Q 누적)</h3>
+            <table>
+              <thead>
+                <tr><th>구분 (단위: 억원)</th><th>제41기 3Q 누적</th><th>제42기 3Q 누적</th><th>증감 / 비고</th></tr>
+              </thead>
+              <tbody>
+                <tr><td data-label="구분">매출액</td><td data-label="제41기 3Q 누적">186,092</td><td data-label="제42기 3Q 누적">174,231</td><td data-label="증감 / 비고">-11,861 (-6.4%)</td></tr>
+                <tr><td data-label="구분">영업이익</td><td data-label="제41기 3Q 누적">3,485</td><td data-label="제42기 3Q 누적">2,896</td><td data-label="증감 / 비고">-589 (-16.9%)</td></tr>
+                <tr><td data-label="구분">금융손익 (순액)</td><td data-label="제41기 3Q 누적">-4,145</td><td data-label="제42기 3Q 누적">-4,017</td><td data-label="증감 / 비고">이자비용 4,485억</td></tr>
+                <tr><td data-label="구분">기타영업외손익 (순액)</td><td data-label="제41기 3Q 누적">+9,380</td><td data-label="제42기 3Q 누적">-1,353</td><td data-label="증감 / 비고">-10,733 (적자전환)</td></tr>
+                <tr><td data-label="구분">분기순이익(손실)</td><td data-label="제41기 3Q 누적">+6,550</td><td data-label="제42기 3Q 누적">+2,389</td><td data-label="증감 / 비고">−4,161 (−63.5%)</td></tr>
+              </tbody>
+            </table>
+            <p><a href="https://dart.fss.or.kr" target="_blank" rel="noopener noreferrer">https://dart.fss.or.kr</a></p>
+            <details class="foreign-citation">
+              <summary>인용 자료 원문 보기</summary>
+              <p>매출과 순이익 감소에도 누적 흑자 유지</p>
+            </details>
+            <p>누적 금융손익과 기타영업외손익은 모두 순손실이지만, 법인세 효과 등을 반영한 최종 당기순이익은 흑자입니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 06 -->
+    <section class="slide" id="slide-06" data-start="300" data-end="360" aria-labelledby="title-06">
+      <div class="eyebrow"><span>PART 02 · QUALITY OF EARNINGS</span><span>06 / 11 · 1 MIN</span></div>
+      <div class="titles">
+        <h2 id="title-06" tabindex="-1">3분기 단독 순이익 7,556억 원은
+영업외손익의 영향</h2>
+        <p class="lead">3분기 연결 순이익에는 영업외손익이 크게 기여했습니다.</p>
+      </div>
+      <div class="body">
+        <div class="metrics">
+          <div class="metric"><strong>7,556억 원</strong><span>3Q 단독 연결 순이익</span></div>
+          <div class="metric"><strong>2,718억 원</strong><span>한국 본사 별도 누적 영업이익</span></div>
+        </div>
+        <div class="cards">
+          <article class="card"><h3>영업외손익 기여</h3><p>3분기 연결 기타영업외손익은 순이익 방향으로 약 3,977억 원, 금융손익은 약 878억 원 기여했습니다(세전).</p></article>
+          <article class="card"><h3>본사 별도 이익 감소</h3><p>한국 본사 별도 기준 누적 영업이익은 2,718억 원으로 전년 동기 5,308억 원보다 감소했습니다.</p></article>
+          <article class="card"><h3>일회성 기저와 파생손실</h3><p>전년 광저우 매각이익 7,594억 원 소멸과 파생평가손실 2,008억 원이 발생했습니다.</p></article>
+        </div>
+      </div>
+      <div class="source-row">
+        <button class="source-toggle" aria-controls="source-06" aria-expanded="false">이 대목의 원고 펼치기</button>
+        <span>DISPLAY / INVESTMENT NOTES</span>
+      </div>
+      <div class="drawer" id="source-06" hidden>
+        <div class="drawer-head">
+          <h3>06 · 3분기 단독 순이익 7,556억 원은 영업외손익의 영향</h3>
+          <button class="source-close" aria-label="원고 닫기">닫기 ×</button>
+        </div>
+        <div class="source-content" tabindex="0" aria-label="이 슬라이드의 발표 원고">
+          <p>3분기 단독 기준 영업이익 2,506억 원, 순이익 7,556억 원이라는 숫자만 보면 어닝 서프라이즈처럼 보입니다. 하지만 이익의 질을 검증해 보면 전혀 다른 그림이 나옵니다.</p>
+          <p>3분기 연결 세전 손익 기준으로 기타영업외손익은 +3,977억 원, 금융손익은 +878억 원이었습니다. 외환 관련 총이익에는 대응하는 손실 항목도 있어 총이익을 그대로 순기여액이나 현금 유입으로 해석하면 안 됩니다.</p>
+          <p>실제로 한국 본사 별도 재무제표 기준으로는 3분기 누적 영업이익은 2,718억 원으로 전년 동기 대비 줄었습니다. 여기에 전년 광저우 매각이익 7,594억 원 기저가 사라지고 누적 파생상품평가손실 2,008억 원이 발생했습니다. 여기에 더해 고질적인 이자비용 부담은 얼마나 심각할까요?</p>
+          <details class="original">
+            <summary>상세 내용 보기</summary>
+            <p class="range">06번 슬라이드에 해당하는 상세 내용을 원래 순서대로 다듬었습니다.</p>
+            <h3>이익의 질(Quality of Earnings) 검증</h3>
+          <p>3분기 연결 세전 손익 기준으로 기타영업외손익은 +3,977억 원, 금융손익은 +878억 원이었습니다. 외환 관련 총이익에는 대응하는 손실 항목도 있어 총이익을 그대로 순기여액이나 현금 유입으로 해석하면 안 됩니다.</p>
+            <p><a href="https://dart.fss.or.kr" target="_blank" rel="noopener noreferrer">https://dart.fss.or.kr</a></p>
+            <details class="foreign-citation">
+              <summary>인용 자료 원문 보기</summary>
+              <p>3분기 단독 순이익 7,556억원은 영업외손익의 영향 / 한국 본사 별도 누적 영업이익 2,718억 원</p>
+            </details>
+            <p>3분기 연결 영업이익 자체도 흑자입니다. 외환 관련 총이익을 순이익 기여액이나 현금 유입액으로 볼 수는 없습니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 07 -->
+    <section class="slide" id="slide-07" data-start="360" data-end="420" aria-labelledby="title-07">
+      <div class="eyebrow"><span>PART 02 · INTEREST BURDEN</span><span>07 / 11 · 1 MIN</span></div>
+      <div class="titles">
+        <h2 id="title-07" tabindex="-1">영업으로 번 돈보다 이자로
+나가는 돈이 1.5배 많은 구조</h2>
+        <p class="lead">누적 이자비용이 영업이익의 155%에 달하며 금리 변동에도 취약합니다.</p>
+      </div>
+      <div class="body">
+        <div class="metrics">
+          <div class="metric"><strong>4,485억 원</strong><span>3Q 누적 이자비용</span></div>
+          <div class="metric"><strong>155%</strong><span>영업이익 대비 이자비용 비중</span></div>
+          <div class="metric"><strong>7.87조 원</strong><span>변동이자율 차입금 규모</span></div>
+        </div>
+        <div class="cards">
+          <article class="card"><h3>이자보상배율 1배 미만</h3><p>누적 영업이익 2,896억 원으로는 이자비용 4,485억 원조차 감당하지 못합니다.</p></article>
+          <article class="card"><h3>변동금리 노출 위험</h3><p>변동금리 차입금 7.87조 원 보유로 금리 1%p 상승 시 연간 787억 원 추가 손실이 발생합니다.</p></article>
+        </div>
+      </div>
+      <div class="source-row">
+        <button class="source-toggle" aria-controls="source-07" aria-expanded="false">이 대목의 원고 펼치기</button>
+        <span>DISPLAY / INVESTMENT NOTES</span>
+      </div>
+      <div class="drawer" id="source-07" hidden>
+        <div class="drawer-head">
+          <h3>07 · 영업으로 번 돈보다 이자로 나가는 돈이 1.5배 많은 구조</h3>
+          <button class="source-close" aria-label="원고 닫기">닫기 ×</button>
+        </div>
+        <div class="source-content" tabindex="0" aria-label="이 슬라이드의 발표 원고">
+          <p>수익성을 갉아먹는 가장 구조적인 요인은 막대한 이자비용입니다. 2026년 3분기 누적 이자비용만 4,485억 원이 인식됐습니다. 같은 기간 연결 영업이익 2,896억 원의 155%에 해당하는 금액입니다.</p>
+          <p>즉, 공장을 돌려서 번 돈의 1.5배가 은행 이자로 빠져나가고 있다는 뜻입니다. 영업 활동으로 이자조차 갚지 못하는 상태가 이어지면서 재무 체력이 빠르게 소진되고 있습니다.</p>
+          <p>게다가 전체 차입금 중 변동이자율 차입금이 7.87조 원에 이릅니다. 시장 금리가 1%포인트만 올라도 연간 787억 원의 이자 손실이 추가로 발생합니다. 그렇다면 전체 부채와 만기 도래 일정은 얼마나 빡빡할까요?</p>
+          <details class="original">
+            <summary>상세 내용 보기</summary>
+            <p class="range">07번 슬라이드에 해당하는 상세 내용을 원래 순서대로 다듬었습니다.</p>
+            <h3>금융비용 잠식 구조 및 금리 민감도</h3>
+            <p>2026년 3분기 누적 이자비용은 4,485억 원으로 동기간 영업이익(2,896억 원)의 155% 수준입니다. 변동이자율 차입금 규모는 7.87조 원이며, 금리 1%p 상승 시 다른 조건이 같다면 연간 세전 손익이 약 787억 원 악화될 수 있다는 공시상 민감도입니다.</p>
+            <p><a href="https://dart.fss.or.kr" target="_blank" rel="noopener noreferrer">https://dart.fss.or.kr</a></p>
+            <details class="foreign-citation">
+              <summary>인용 자료 원문 보기</summary>
+              <p>영업으로 번 돈보다 이자로 나가는 돈이 1.5배 많은 구조 — 4,485억 원 (2026년 3분기 누적 이자비용, 동기간 영업이익 2,896억원의 155%)</p>
+            </details>
+            <p>영업현금흐름으로 금융비용을 충당하지 못하는 구조가 고착화되어 있습니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 08 -->
+    <section class="slide" id="slide-08" data-start="420" data-end="480" aria-labelledby="title-08">
+      <div class="eyebrow"><span>PART 03 · BALANCE SHEET & MATURITY</span><span>08 / 11 · 1 MIN</span></div>
+      <div class="titles">
+        <h2 id="title-08" tabindex="-1">부채비율 254%로 재상승
+1년 내 도래 부채 10.48조 원</h2>
+        <p class="lead">보유 현금성자산은 1.51조 원에 불과해 단기 차환 압박이 극심합니다.</p>
+      </div>
+      <div class="body">
+        <div class="metrics">
+          <div class="metric"><strong>254%</strong><span>부채비율 (25년말 243%)</span></div>
+          <div class="metric"><strong>12.03조 원</strong><span>총 차입금(사채 포함)</span></div>
+          <div class="metric"><strong>1.51조 원</strong><span>보유 현금성자산</span></div>
+          <div class="metric"><strong>141%</strong><span>순차입금비율</span></div>
+        </div>
+        <div class="cards">
+          <article class="card"><h3>6개월 이내 8.33조 원 집중</h3><p>총 계약상 현금유출 18.20조 원 중 45.8%가 6개월 안에 만기가 도래합니다.</p></article>
+          <article class="card"><h3>1년 내 만기 10.48조 원</h3><p>6~12개월 만기 2.15조 원(11.8%)을 합산하면 1년 내 상환액이 57.6%에 달합니다.</p></article>
+        </div>
+      </div>
+      <div class="source-row">
+        <button class="source-toggle" aria-controls="source-08" aria-expanded="false">이 대목의 원고 펼치기</button>
+        <span>DISPLAY / INVESTMENT NOTES</span>
+      </div>
+      <div class="drawer" id="source-08" hidden>
+        <div class="drawer-head">
+          <h3>08 · 부채비율 254%로 재상승, 1년 내 도래 부채 10.48조 원</h3>
+          <button class="source-close" aria-label="원고 닫기">닫기 ×</button>
+        </div>
+        <div class="source-content" tabindex="0" aria-label="이 슬라이드의 발표 원고">
+          <p>재무상태표의 레버리지 지표는 다시 위험 수위로 올라섰습니다. 부채비율은 2025년 말 243%에서 올해 3분기 254%로 재상승했고, 사채를 포함한 총 차입금은 12.03조 원, 순차입금비율은 141%입니다.</p>
+          <p>더 심각한 것은 만기 구조입니다. 이자를 포함한 금융부채 계약상 현금유출 총액 18.20조 원 가운데 6개월 이내에 갚아야 할 금액이 8.33조 원으로 전체의 45.8%를 차지합니다.</p>
+          <p>6개월에서 12개월 사이 만기 물량 2.15조 원까지 더하면 1년 내 도래하는 금융부채만 10.48조 원입니다. 반면 보유 현금성자산은 1.51조 원뿐입니다. 여기에 재고와 설비투자까지 현금을 빨아들이고 있는데, 운전자본 상황은 어떨까요?</p>
+          <details class="original">
+            <summary>상세 내용 보기</summary>
+            <p class="range">08번 슬라이드에 해당하는 상세 내용을 원래 순서대로 다듬었습니다.</p>
+            <h3>재무상태표 주요 지표 및 금융부채 만기 분포</h3>
+            <table>
+              <thead>
+                <tr><th>만기 구간 (총 18.20조원, 이자 포함)</th><th>금액</th><th>비중</th></tr>
+              </thead>
+              <tbody>
+                <tr><td data-label="만기 구간">6개월 이내</td><td data-label="금액">8.33조원</td><td data-label="비중">45.8%</td></tr>
+                <tr><td data-label="만기 구간">6~12개월</td><td data-label="금액">2.15조원</td><td data-label="비중">11.8%</td></tr>
+                <tr><td data-label="만기 구간">1~2년 이내</td><td data-label="금액">4.74조원</td><td data-label="비중">26.0%</td></tr>
+                <tr><td data-label="만기 구간">2년 초과</td><td data-label="금액">2.98조원</td><td data-label="비중">16.4%</td></tr>
+              </tbody>
+            </table>
+            <p><a href="https://dart.fss.or.kr" target="_blank" rel="noopener noreferrer">https://dart.fss.or.kr</a></p>
+            <details class="foreign-citation">
+              <summary>인용 자료 원문 보기</summary>
+              <p>부채비율 254%로 재상승, 1년 내 도래 금융부채 10.48조원 / 총 차입금 12.03조, 보유 현금성자산 1.51조, 순차입금비율 141%</p>
+            </details>
+            <p>현금성자산 대비 단기 상환 예정 부채가 약 7배에 달해 단기 유동성을 점검할 필요가 있습니다. 계약상 지급액에는 매입채무와 리스부채 등이 포함되므로 현금과의 차이가 곧 차환 필요액은 아닙니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 09 -->
+    <section class="slide" id="slide-09" data-start="480" data-end="540" aria-labelledby="title-09">
+      <div class="eyebrow"><span>PART 03 · WORKING CAPITAL & CAPEX</span><span>09 / 11 · 1 MIN</span></div>
+      <div class="titles">
+        <h2 id="title-09" tabindex="-1">재고 급증과 투자 확대가
+야기하는 현금흐름 병목</h2>
+        <p class="lead">운전자본이 묶인 가운데 CAPEX 증액과 단기차입 차환이 겹치고 있습니다.</p>
+      </div>
+      <div class="body">
+        <div class="cards">
+          <article class="card"><h3>재고자산 25.5% 급증</h3><p>25년말 2.55조 원에서 3.19조 원으로 늘며 평가손실 289억 원이 발생했습니다.</p></article>
+          <article class="card"><h3>CAPEX 2조 원대 확대</h3><p>25년 1.4조 원 대비 대폭 증액됐으며 미기표 투자 약정액만 1.08조 원입니다.</p></article>
+          <article class="card"><h3>공급자금융약정 1.06조</h3><p>구매카드·외담대 잔액 1.06조 원 등 실질 차입 성격의 운전자본 연장에 의존합니다.</p></article>
+          <article class="card"><h3>단기차입금 2.5배 급증</h3><p>25년말 8,107억 원에서 2.02조 원으로 급증하며 단기 조달 부담이 커졌습니다.</p></article>
+        </div>
+      </div>
+      <div class="source-row">
+        <button class="source-toggle" aria-controls="source-09" aria-expanded="false">이 대목의 원고 펼치기</button>
+        <span>DISPLAY / INVESTMENT NOTES</span>
+      </div>
+      <div class="drawer" id="source-09" hidden>
+        <div class="drawer-head">
+          <h3>09 · 재고 급증과 투자 확대가 야기하는 현금흐름 병목</h3>
+          <button class="source-close" aria-label="원고 닫기">닫기 ×</button>
+        </div>
+        <div class="source-content" tabindex="0" aria-label="이 슬라이드의 발표 원고">
+          <p>운전자본과 설비투자 쪽을 보면 현금흐름 병목이 한층 뚜렷해집니다. 먼저 재고자산이 2025년 말 2.55조 원에서 3분기 말 3.19조 원으로 25.5%나 불어났고, 누적 재고평가손실도 289억 원 발생했습니다.</p>
+          <p>재고가 쌓이는데도 설비투자는 작년 1.4조 원에서 올해 2조 원 초반대로 크게 늘렸습니다. 아직 재무제표에 반영되지 않은 미기표 투자 약정액만 1.08조 원이 대기하고 있습니다.</p>
+          <p>부족한 현금을 메우기 위해 구매카드와 외담대 같은 공급자금융약정을 1.06조 원까지 활용하고, 장기차입금을 갚기 위해 단기차입금을 8,107억 원에서 2.02조 원으로 2.5배나 늘렸습니다. 마지막으로 거시 환경의 하방 리스크와 투자 결론을 정리해 보겠습니다.</p>
+          <details class="original">
+            <summary>상세 내용 보기</summary>
+            <p class="range">09번 슬라이드에 해당하는 상세 내용을 원래 순서대로 다듬었습니다.</p>
+            <h3>운전자본 및 현금흐름 압박 요인 상세</h3>
+            <p>1) 재고자산: 25년말 2.55조 원 → 3Q말 3.19조 원(+25.5%), 평가손실 289억 원. 2) CAPEX: 25년 1.4조 원 → 2조 원 초반대 확대, 미기표 투자 약정 1.08조 원. 3) 공급자금융약정: 구매카드·외담대 1.06조 원. 4) 단기차입금: 25년말 8,107억 원 → 3Q말 2.02조 원(2.5배 증가).</p>
+            <p><a href="https://dart.fss.or.kr" target="_blank" rel="noopener noreferrer">https://dart.fss.or.kr</a></p>
+            <details class="foreign-citation">
+              <summary>인용 자료 원문 보기</summary>
+              <p>재고 급증과 투자 확대가 야기하는 현금흐름 병목 — 단기차입금 증가</p>
+            </details>
+            <p>차입 구조의 단기화와 운전자본 부담 가중은 유동성 리스크를 증폭시키는 요인입니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 10 -->
+    <section class="slide" id="slide-10" data-start="540" data-end="600" aria-labelledby="title-10">
+      <div class="eyebrow"><span>CONCLUSION · SELL RECOMMENDATION</span><span>10 / 11 · 1 MIN</span></div>
+      <div class="titles">
+        <h2 id="title-10" tabindex="-1">반등 모멘텀 부재 속
+매도 포지션 유지 권고</h2>
+        <p class="lead">구조적 저수익성과 차환 리스크 해소 전까지 비중 축소가 유효합니다.</p>
+      </div>
+      <div class="body">
+        <div class="metrics">
+          <div class="metric"><strong>1.76조 원</strong><span>별도 기준 누적 결손금</span></div>
+          <div class="metric"><strong>7.44조 원</strong><span>연결 자본총계</span></div>
+        </div>
+        <div class="cards">
+          <article class="card"><h3>칩플레이션 역풍</h3><p>AI발 반도체 가격 상승이 세트 원가 부담과 패널 판가 인하 압박으로 전이됩니다.</p></article>
+          <article class="card"><h3>환율·지정학 리스크</h3><p>원/달러 하락 시 영업이익 급감과 중동발 원재료 공급망 불확실성이 상존합니다.</p></article>
+          <article class="card"><h3>연결·별도 자본 구분</h3><p>별도 결손금은 1.76조 원, 별도 자본총계는 3.56조 원입니다. 7.44조 원은 연결 자본총계입니다.</p></article>
+          <article class="card"><h3>투자의견 SELL</h3><p>본업 수익성 회복과 단기 차환 리스크 해소 전까지 매도 의견을 유지합니다.</p></article>
+        </div>
+      </div>
+      <div class="source-row">
+        <button class="source-toggle" aria-controls="source-10" aria-expanded="false">이 대목의 원고 펼치기</button>
+        <span>DISPLAY / INVESTMENT NOTES</span>
+      </div>
+      <div class="drawer" id="source-10" hidden>
+        <div class="drawer-head">
+          <h3>10 · 반등 모멘텀 부재 속 매도 포지션 유지 권고</h3>
+          <button class="source-close" aria-label="원고 닫기">닫기 ×</button>
+        </div>
+        <div class="source-content" tabindex="0" aria-label="이 슬라이드의 발표 원고">
+          <p>대외 영업 환경 역시 우호적이지 않습니다. AI 투자 열풍으로 반도체 가격이 급등하는 이른바 '칩플레이션'이 고객사의 세트 원가 부담을 키우고, 이는 결국 디스플레이 패널 판가 인하 압박으로 되돌아옵니다.</p>
+          <p>환율과 지정학 변수도 부담입니다. 원/달러 환율이 하락하면 영업이익이 급감하는 민감한 구조인 데다 중동발 원재료 공급망 불확실성까지 겹쳐 있습니다. 별도 기준 누적 결손금은 1.76조 원에 달하고 별도 자본총계는 3.56조 원입니다. 연결 자본총계는 2025년 말 7.84조 원에서 7.44조 원으로 줄었습니다.</p>
+          <p>정리하겠습니다. 외형 축소, 이자비용 잠식, 단기 차입 급증이라는 구조적 병목이 해소되기 전까지는 주가의 추세적 반등을 기대하기 어렵습니다. LG디스플레이에 대해 비중 축소 및 매도 포지션 유지를 권고합니다.</p>
+          <details class="original">
+            <summary>상세 내용 보기</summary>
+            <p class="range">10번 슬라이드에 해당하는 상세 내용을 원래 순서대로 다듬었습니다.</p>
+            <h3>하방 리스크 및 밸류에이션 결론</h3>
+            <p>칩플레이션에 따른 전방 세트 원가 압박, 원/달러 하락 시 영업이익 민감도, 중동발 공급망 리스크가 하방 압력으로 작용합니다. 별도 결손금 1.76조 원 및 연결 자본총계 7.44조 원를 감안하여 투자의견 SELL(매도)을 제시합니다.</p>
+            <p><a href="https://dart.fss.or.kr" target="_blank" rel="noopener noreferrer">https://dart.fss.or.kr</a></p>
+            <details class="foreign-citation">
+              <summary>인용 자료 원문 보기</summary>
+              <p>투자의견 SELL: 구조적 저수익성과 차환 리스크 해소 전까지 비중 축소 및 매도 유효 / 본 발표 자료는 엘지디스플레이(주) 제42기 3분기 보고서(2026.11.16 공시)의 객관적 재무 수치와 사업 현황 데이터를 바탕으로 작성되었습니다.</p>
+            </details>
+            <p>1~9월 연결 영업활동현금흐름은 전년 동기 8,629억 원에서 2조 2,953억 원으로 늘었습니다. 이 금액은 설비투자 차감 전입니다. 매도는 작성자의 의견이며, 현재 주가가 위험을 얼마나 반영했는지는 이 분기보고서만으로 판단할 수 없습니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 11: DISCLAIMER -->
+    <section class="slide" id="slide-11" data-start="600" data-end="720" aria-labelledby="title-11">
+      <div class="eyebrow"><span>DISCLAIMER</span><span>11 / 11 · 2 MIN</span></div>
+      <div class="titles">
+        <h2 id="title-11" tabindex="-1">중요 법적 면책 고지
+IMPORTANT LEGAL DISCLAIMER</h2>
+        <p class="lead">본 사이트의 모든 콘텐츠는 정보·교육 목적이며, 투자 자문이 아닙니다.</p>
+      </div>
+      <div class="body">
+        <div class="cards">
+          <article class="card"><h3>청약·자문 부인</h3><p>매도·매수 청약 권유가 아니며, 투자·법률·세무·회계 자문이 아닙니다.</p></article>
+          <article class="card"><h3>자문 관계 부재</h3><p>작성자는 등록된 투자자문업자·중개업자가 아니며, 자문·수탁 관계가 형성되지 않습니다.</p></article>
+          <article class="card"><h3>위험·실사 의무</h3><p>모든 투자에는 원금 손실 위험이 따르며, 본인 책임하에 실사·전문가 상담이 필요합니다.</p></article>
+          <article class="card"><h3>정확성·책임 한계</h3><p>콘텐츠는 "있는 그대로" 제공되며, 이의 신뢰로 인한 손해에 대해 책임지지 않습니다.</p></article>
+        </div>
+      </div>
+      <div class="source-row">
+        <button class="source-toggle" aria-controls="source-11" aria-expanded="false">면책 고지 전문 펼치기</button>
+        <span>LEGAL / DISCLAIMER</span>
+      </div>
+      <div class="drawer" id="source-11" hidden>
+        <div class="drawer-head">
+          <h3>중요 법적 면책 고지 / IMPORTANT LEGAL DISCLAIMER</h3>
+          <button class="source-close" aria-label="원고 닫기">닫기 ×</button>
+        </div>
+        <div class="source-content" tabindex="0" aria-label="중요 법적 면책 고지">
+          <h3>English</h3>
+          <p><strong>No Offer or Solicitation:</strong> This GitHub Pages site and its content (the “Content”) are provided for informational and educational purposes only. The Content does not constitute an offer to sell, a solicitation of an offer to buy, or a recommendation regarding any security, investment product, or financial instrument. Nothing contained herein shall be construed as investment advice, legal advice, tax advice, or accounting advice.</p>
+          <p><strong>No Advisory Relationship:</strong> I am not a registered investment adviser, broker-dealer, or financial planner in any jurisdiction, including but not limited to the Republic of Korea (under the Financial Investment Services and Capital Markets Act) and the United States (under the Investment Advisers Act of 1940). Your access to or use of this site does not create an advisory, fiduciary, or professional-client relationship between you and the author.</p>
+          <p><strong>Assumption of Risk and Due Diligence:</strong> All investment involves substantial risk, including the possible loss of principal. Past performance is not indicative of future results. You are solely responsible for conducting your own independent research and due diligence, and for consulting with your own qualified financial, legal, and tax professionals before making any investment decision. You agree that you will not rely on the Content as a basis for any investment decision.</p>
+          <p><strong>Accuracy and Completeness:</strong> The Content is provided “AS IS” and “AS AVAILABLE” without warranties of any kind, either express or implied, including but not limited to accuracy, completeness, timeliness, or fitness for a particular purpose. I make no representation or warranty that the information contained herein is accurate, complete, or current. The Content may contain errors or omissions.</p>
+          <p><strong>Limitation of Liability:</strong> To the maximum extent permitted by applicable law, I disclaim all liability for any direct, indirect, incidental, special, consequential, or punitive damages arising out of or related to your access to, use of, or reliance on the Content. This limitation applies regardless of the legal theory (contract, tort, negligence, strict liability, or otherwise) and even if I have been advised of the possibility of such damages.</p>
+          <p><strong>Forward-Looking Statements:</strong> Any forward-looking statements, projections, or estimates contained herein are based on assumptions that may not materialize. Actual results may differ materially. I undertake no obligation to update any forward-looking statement.</p>
+          <p><strong>External Links:</strong> This site may contain links to third-party websites. I am not responsible for the content, accuracy, or practices of any third-party sites.</p>
+
+          <h3>한국어</h3>
+          <p><strong>청약 권유 및 자문 부인:</strong> 본 GitHub Pages 사이트 및 그 콘텐츠(이하 “콘텐츠”)는 오직 정보 제공 및 교육 목적으로 제공됩니다. 본 콘텐츠는 특정 증권, 투자 상품 또는 금융 상품에 대한 매도 청약, 매수 청약의 권유 또는 추천을 구성하지 않습니다. 본문의 어떠한 내용도 투자 자문, 법률 자문, 세무 자문 또는 회계 자문으로 해석되어서는 안 됩니다.</p>
+          <p><strong>자문 관계의 부재:</strong> 작성자는 한국 「자본시장과 금융투자업에 관한 법률」 및 미국 「1940년 투자자문업법」을 포함하되 이에 국한되지 않는 어떠한 관할권에서도 등록된 투자자문업자, 투자중개업자 또는 재무설계사가 아닙니다. 귀하의 본 사이트 접속 또는 이용은 귀하와 작성자 간에 자문, 수탁 또는 전문가-고객 관계를 형성하지 않습니다.</p>
+          <p><strong>위험 감수 및 실사 의무:</strong> 모든 투자에는 원금 손실 가능성을 포함한 중대한 위험이 수반됩니다. 과거 성과는 미래 결과를 보장하지 않습니다. 귀하는 전적으로 본인 책임하에 독립적인 조사와 실사를 수행하고, 투자 결정을 내리기 전에 자격을 갖춘 재무, 법률 및 세무 전문가와 상담해야 합니다. 귀하는 어떠한 투자 결정의 근거로 콘텐츠를 신뢰하지 않을 것에 동의합니다.</p>
+          <p><strong>정확성 및 완전성:</strong> 콘텐츠는 정확성, 완전성, 적시성 또는 특정 목적에 대한 적합성을 포함하되 이에 국한되지 않는 어떠한 명시적 또는 묵시적 보증도 없이 “있는 그대로” 제공됩니다. 작성자는 본문에 포함된 정보가 정확하거나 완전하거나 최신 상태임을 진술하거나 보증하지 않습니다. 콘텐츠에는 오류나 누락이 있을 수 있습니다.</p>
+          <p><strong>책임의 제한:</strong> 관련 법률이 허용하는 최대 한도 내에서, 작성자는 귀하의 콘텐츠 접속, 이용 또는 신뢰로 인해 발생하거나 이와 관련된 모든 직접적, 간접적, 부수적, 특별, 결과적 또는 징벌적 손해에 대한 모든 책임을 부인합니다. 본 책임 제한은 법적 이론(계약, 불법행위, 과실, 무과실 책임 등)에 관계없이 적용되며, 작성자가 그러한 손해의 가능성을 고지받은 경우에도 적용됩니다.</p>
+          <p><strong>미래 예측 진술:</strong> 본문에 포함된 모든 미래 예측 진술, 전망 또는 추정은 실현되지 않을 수 있는 가정에 기반합니다. 실제 결과는 중대하게 다를 수 있습니다. 작성자는 미래 예측 진술을 업데이트할 의무를 부담하지 않습니다.</p>
+          <p><strong>외부 링크:</strong> 본 사이트에는 제3자 웹사이트 링크가 포함될 수 있습니다. 작성자는 제3자 사이트의 콘텐츠, 정확성 또는 관행에 대해 책임지지 않습니다.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <dialog id="toc-dialog" aria-labelledby="toc-title">
+    <div class="dhead">
+      <h2 id="toc-title">발표 목차</h2>
+      <button id="toc-close" aria-label="목차 닫기">닫기 ×</button>
+    </div>
+    <div class="toc" id="toc-list"></div>
+  </dialog>
+
+  <dialog id="info-dialog" aria-labelledby="info-title">
+    <div class="dhead">
+      <h2 id="info-title">자료 안내</h2>
+      <button id="info-close" aria-label="안내 닫기">닫기 ×</button>
+    </div>
+    <div class="about">
+      <h3>LG디스플레이(034220) 구조적 한계와 매도 논리</h3>
+      <p>엘지디스플레이(주) 제42기 3분기 보고서(2026.11.16 공시)의 연결·별도 재무제표 및 사업 현황 데이터를 바탕으로 외형 축소, 재무 레버리지, 유동성 압박을 분석한 투자 리서치 발표자료입니다.</p>
+      <ul>
+        <li><strong>슬라이드 이동:</strong> 좌우 방향키(← →), PageUp/PageDown, Space 또는 하단 이전/다음 버튼</li>
+        <li><strong>발표 원고:</strong> 각 슬라이드 하단의 ‘이 대목의 원고 펼치기’ 버튼으로 구어체 원고 및 상세 데이터 열람</li>
+        <li><strong>단축키:</strong> F(전체화면), P(인쇄 · PDF), T(목차 열기)</li>
+      </ul>
+    </div>
+  </dialog>
+</main>
+<footer class="bottom">
+  <div class="nav">
+    <button id="prev">← 이전</button>
+    <span class="counter" id="counter">01 / 11</span>
+    <button id="next">다음 →</button>
+  </div>
+  <span class="hint">← → 이동 · F 전체화면 · P 인쇄 · T 목차</span>
+  <div class="timer">
+    <output id="clock">00:00</output>
+    <button id="timer-toggle">시작</button>
+    <button class="reset" id="timer-reset">리셋</button>
+  </div>
+  <div class="progress" id="progress"></div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<section class="print-source" id="print-source">
+  <h2>중요 법적 면책 고지 / IMPORTANT LEGAL DISCLAIMER</h2>
+  <article>
+    <h3>English</h3>
+    <p><strong>No Offer or Solicitation:</strong> This GitHub Pages site and its content (the “Content”) are provided for informational and educational purposes only. The Content does not constitute an offer to sell, a solicitation of an offer to buy, or a recommendation regarding any security, investment product, or financial instrument. Nothing contained herein shall be construed as investment advice, legal advice, tax advice, or accounting advice.</p>
+    <p><strong>No Advisory Relationship:</strong> I am not a registered investment adviser, broker-dealer, or financial planner in any jurisdiction, including but not limited to the Republic of Korea (under the Financial Investment Services and Capital Markets Act) and the United States (under the Investment Advisers Act of 1940). Your access to or use of this site does not create an advisory, fiduciary, or professional-client relationship between you and the author.</p>
+    <p><strong>Assumption of Risk and Due Diligence:</strong> All investment involves substantial risk, including the possible loss of principal. Past performance is not indicative of future results. You are solely responsible for conducting your own independent research and due diligence, and for consulting with your own qualified financial, legal, and tax professionals before making any investment decision. You agree that you will not rely on the Content as a basis for any investment decision.</p>
+    <p><strong>Accuracy and Completeness:</strong> The Content is provided “AS IS” and “AS AVAILABLE” without warranties of any kind, either express or implied, including but not limited to accuracy, completeness, timeliness, or fitness for a particular purpose. I make no representation or warranty that the information contained herein is accurate, complete, or current. The Content may contain errors or omissions.</p>
+    <p><strong>Limitation of Liability:</strong> To the maximum extent permitted by applicable law, I disclaim all liability for any direct, indirect, incidental, special, consequential, or punitive damages arising out of or related to your access to, use of, or reliance on the Content. This limitation applies regardless of the legal theory (contract, tort, negligence, strict liability, or otherwise) and even if I have been advised of the possibility of such damages.</p>
+    <p><strong>Forward-Looking Statements:</strong> Any forward-looking statements, projections, or estimates contained herein are based on assumptions that may not materialize. Actual results may differ materially. I undertake no obligation to update any forward-looking statement.</p>
+    <p><strong>External Links:</strong> This site may contain links to third-party websites. I am not responsible for the content, accuracy, or practices of any third-party sites.</p>
+
+    <h3>한국어</h3>
+    <p><strong>청약 권유 및 자문 부인:</strong> 본 GitHub Pages 사이트 및 그 콘텐츠(이하 “콘텐츠”)는 오직 정보 제공 및 교육 목적으로 제공됩니다. 본 콘텐츠는 특정 증권, 투자 상품 또는 금융 상품에 대한 매도 청약, 매수 청약의 권유 또는 추천을 구성하지 않습니다. 본문의 어떠한 내용도 투자 자문, 법률 자문, 세무 자문 또는 회계 자문으로 해석되어서는 안 됩니다.</p>
+    <p><strong>자문 관계의 부재:</strong> 작성자는 한국 「자본시장과 금융투자업에 관한 법률」 및 미국 「1940년 투자자문업법」을 포함하되 이에 국한되지 않는 어떠한 관할권에서도 등록된 투자자문업자, 투자중개업자 또는 재무설계사가 아닙니다. 귀하의 본 사이트 접속 또는 이용은 귀하와 작성자 간에 자문, 수탁 또는 전문가-고객 관계를 형성하지 않습니다.</p>
+    <p><strong>위험 감수 및 실사 의무:</strong> 모든 투자에는 원금 손실 가능성을 포함한 중대한 위험이 수반됩니다. 과거 성과는 미래 결과를 보장하지 않습니다. 귀하는 전적으로 본인 책임하에 독립적인 조사와 실사를 수행하고, 투자 결정을 내리기 전에 자격을 갖춘 재무, 법률 및 세무 전문가와 상담해야 합니다. 귀하는 어떠한 투자 결정의 근거로 콘텐츠를 신뢰하지 않을 것에 동의합니다.</p>
+    <p><strong>정확성 및 완전성:</strong> 콘텐츠는 정확성, 완전성, 적시성 또는 특정 목적에 대한 적합성을 포함하되 이에 국한되지 않는 어떠한 명시적 또는 묵시적 보증도 없이 “있는 그대로” 제공됩니다. 작성자는 본문에 포함된 정보가 정확하거나 완전하거나 최신 상태임을 진술하거나 보증하지 않습니다. 콘텐츠에는 오류나 누락이 있을 수 있습니다.</p>
+    <p><strong>책임의 제한:</strong> 관련 법률이 허용하는 최대 한도 내에서, 작성자는 귀하의 콘텐츠 접속, 이용 또는 신뢰로 인해 발생하거나 이와 관련된 모든 직접적, 간접적, 부수적, 특별, 결과적 또는 징벌적 손해에 대한 모든 책임을 부인합니다. 본 책임 제한은 법적 이론(계약, 불법행위, 과실, 무과실 책임 등)에 관계없이 적용되며, 작성자가 그러한 손해의 가능성을 고지받은 경우에도 적용됩니다.</p>
+    <p><strong>미래 예측 진술:</strong> 본문에 포함된 모든 미래 예측 진술, 전망 또는 추정은 실현되지 않을 수 있는 가정에 기반합니다. 실제 결과는 중대하게 다를 수 있습니다. 작성자는 미래 예측 진술을 업데이트할 의무를 부담하지 않습니다.</p>
+    <p><strong>외부 링크:</strong> 본 사이트에는 제3자 웹사이트 링크가 포함될 수 있습니다. 작성자는 제3자 사이트의 콘텐츠, 정확성 또는 관행에 대해 책임지지 않습니다.</p>
+  </article>
+</section>
+<script>
+(function(){
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const total = slides.length;
+  const prevBtn = document.getElementById('prev');
+  const nextBtn = document.getElementById('next');
+  const counter = document.getElementById('counter');
+  const progress = document.getElementById('progress');
+  const menuBtn = document.getElementById('menu');
+  const fullscreenBtn = document.getElementById('fullscreen');
+  const printBtn = document.getElementById('print');
+  const infoBtn = document.getElementById('info');
+  const tocDialog = document.getElementById('toc-dialog');
+  const tocClose = document.getElementById('toc-close');
+  const tocList = document.getElementById('toc-list');
+  const infoDialog = document.getElementById('info-dialog');
+  const infoClose = document.getElementById('info-close');
+  const clock = document.getElementById('clock');
+  const timerToggle = document.getElementById('timer-toggle');
+  const timerReset = document.getElementById('timer-reset');
+  const toast = document.getElementById('toast');
+
+  let current = 0;
+  let seconds = 0;
+  let timerId = null;
+  let toastId = null;
+
+  function showToast(msg){
+    toast.textContent = msg;
+    clearTimeout(toastId);
+    toastId = setTimeout(() => { toast.textContent = ''; }, 2400);
+  }
+
+  function layout(){
+    const vp = document.getElementById('viewport');
+    const stage = document.getElementById('stage');
+    const compact = window.innerWidth < 700;
+    document.body.classList.toggle('compact', compact);
+
+    const W = compact ? 480 : 1200;
+    const H = compact ? 860 : 720;
+    const vw = vp.clientWidth;
+    const vh = vp.clientHeight;
+    const s = Math.min(vw / W, vh / H);
+
+    stage.style.transform = 'scale(' + s + ')';
+  }
+
+  function closeAllDrawers(){
+    slides.forEach(s => {
+      const btn = s.querySelector('.source-toggle');
+      const drawer = s.querySelector('.drawer');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+      if (drawer) drawer.hidden = true;
+    });
+  }
+
+  function goTo(index){
+    if (index < 0 || index >= total) return;
+    closeAllDrawers();
+    slides.forEach((s, i) => s.classList.toggle('active', i === index));
+    current = index;
+    const nn = String(current + 1).padStart(2, '0');
+    const tt = String(total).padStart(2, '0');
+    counter.textContent = nn + ' / ' + tt;
+    progress.style.width = ((current + 1) / total * 100) + '%';
+    prevBtn.disabled = current === 0;
+    nextBtn.disabled = current === total - 1;
+  }
+
+  slides.forEach((slide, idx) => {
+    const titleEl = slide.querySelector('h1, h2');
+    const titleText = titleEl ? titleEl.textContent.replace(/\s+/g, ' ').trim() : ('슬라이드 ' + (idx + 1));
+    const itemBtn = document.createElement('button');
+    const numSpan = document.createElement('span');
+    numSpan.textContent = String(idx + 1).padStart(2, '0');
+    itemBtn.appendChild(numSpan);
+    itemBtn.appendChild(document.createTextNode(titleText));
+    itemBtn.addEventListener('click', () => {
+      goTo(idx);
+      tocDialog.close();
+    });
+    tocList.appendChild(itemBtn);
+
+    const toggleBtn = slide.querySelector('.source-toggle');
+    const drawer = slide.querySelector('.drawer');
+    const closeBtn = slide.querySelector('.source-close');
+    if (toggleBtn && drawer){
+      toggleBtn.addEventListener('click', () => {
+        const isOpen = toggleBtn.getAttribute('aria-expanded') === 'true';
+        toggleBtn.setAttribute('aria-expanded', String(!isOpen));
+        drawer.hidden = isOpen;
+      });
+    }
+    if (closeBtn && toggleBtn && drawer){
+      closeBtn.addEventListener('click', () => {
+        toggleBtn.setAttribute('aria-expanded', 'false');
+        drawer.hidden = true;
+        toggleBtn.focus();
+      });
+    }
+  });
+
+  prevBtn.addEventListener('click', () => goTo(current - 1));
+  nextBtn.addEventListener('click', () => goTo(current + 1));
+
+  menuBtn.addEventListener('click', () => tocDialog.showModal());
+  tocClose.addEventListener('click', () => tocDialog.close());
+  infoBtn.addEventListener('click', () => infoDialog.showModal());
+  infoClose.addEventListener('click', () => infoDialog.close());
+
+  [tocDialog, infoDialog].forEach(dlg => {
+    dlg.addEventListener('click', e => {
+      if (e.target === dlg) dlg.close();
+    });
+  });
+
+  fullscreenBtn.addEventListener('click', () => {
+    if (!document.fullscreenElement){
+      document.documentElement.requestFullscreen().catch(() => showToast('전체화면을 지원하지 않는 환경입니다.'));
+    } else {
+      document.exitFullscreen();
+    }
+  });
+
+  printBtn.addEventListener('click', () => {
+    document.body.classList.remove('print-manuscript');
+    document.body.classList.add('print-slides');
+    window.print();
+  });
+
+  function formatTime(sec){
+    const m = String(Math.floor(sec / 60)).padStart(2, '0');
+    const s = String(sec % 60).padStart(2, '0');
+    return m + ':' + s;
+  }
+
+  timerToggle.addEventListener('click', () => {
+    if (timerId){
+      clearInterval(timerId);
+      timerId = null;
+      timerToggle.textContent = '시작';
+    } else {
+      timerId = setInterval(() => {
+        seconds += 1;
+        clock.textContent = formatTime(seconds);
+      }, 1000);
+      timerToggle.textContent = '일시정지';
+    }
+  });
+
+  timerReset.addEventListener('click', () => {
+    clearInterval(timerId);
+    timerId = null;
+    seconds = 0;
+    clock.textContent = '00:00';
+    timerToggle.textContent = '시작';
+  });
+
+  document.addEventListener('keydown', e => {
+    if (tocDialog.open || infoDialog.open) return;
+    const activeDrawer = slides[current].querySelector('.drawer:not([hidden])');
+    if (e.key === 'Escape' && activeDrawer){
+      closeAllDrawers();
+      return;
+    }
+    if (activeDrawer) return;
+    if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
+
+    if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' '){
+      e.preventDefault();
+      goTo(current + 1);
+    } else if (e.key === 'ArrowLeft' || e.key === 'PageUp'){
+      e.preventDefault();
+      goTo(current - 1);
+    } else if (e.key === 'f' || e.key === 'F'){
+      e.preventDefault();
+      fullscreenBtn.click();
+    } else if (e.key === 'p' || e.key === 'P'){
+      e.preventDefault();
+      printBtn.click();
+    } else if (e.key === 't' || e.key === 'T'){
+      e.preventDefault();
+      tocDialog.showModal();
+    }
+  });
+
+  window.addEventListener('resize', layout);
+  window.addEventListener('orientationchange', layout);
+  document.addEventListener('DOMContentLoaded', () => {
+    goTo(0);
+    layout();
+  });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
+})();
+</script>
+</body>
+</html>
